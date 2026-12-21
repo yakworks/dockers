@@ -12,5 +12,6 @@ RUN test -x /opt/mssql-tools18/bin/sqlcmd \
 
 COPY docker-entrypoint.sh /usr/local/bin/
 COPY docker-entrypoint-initdb.sh /usr/local/bin/
+RUN chmod 755 /usr/local/bin/docker-entrypoint.sh /usr/local/bin/docker-entrypoint-initdb.sh
 
 ENTRYPOINT ["docker-entrypoint.sh"]
